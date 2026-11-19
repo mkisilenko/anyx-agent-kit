@@ -1,6 +1,6 @@
 # Install Anyx Agent Kit
 
-**TLDR:** Install the complete skill folders, connect Anyx through your MCP host, and select a group and time window. A skill installation and an authenticated Anyx connection are separate readiness checks.
+**TLDR:** Install the complete skill folders, connect Anyx through your MCP host, and select a group and time window. A skill installation and an authenticated Anyx connection are separate readiness checks. Both have been observed in Claude Code on one existing Windows machine: installation on 17 November 2026 (2.1.319), fresh sign-in consent on 18 November, and authenticated reads on 19 November 2026 (2.1.328).
 
 ## Prerequisites
 
@@ -8,6 +8,8 @@
 - A host that supports the Agent Skills format and authenticated Streamable HTTP MCP.
 - Access to the local kit or an approved release archive.
 - An initial group, time window, timezone, and output language approved by the user.
+- For the local dashboard and HTML deck helpers: Python.
+- Only for rendered video: Python plus an existing Hyperframes CLI, Node 22 or later, FFmpeg/FFprobe and Chrome. Catch-up and materials review need none of these local tools; the dashboard and deck need Python but not the video toolchain.
 
 Use the [Anyx MCP quickstart](https://docs.anyx.app/developers/mcp-quickstart) for the current endpoint and authentication procedure. Consult the [tool reference](https://docs.anyx.app/developers/mcp-tools) for the current schema. Keep credentials in the host's authentication or secret storage.
 
@@ -74,7 +76,13 @@ foreach ($skillName in $skillNames) {
 
 Confirm discovery in the host. In Codex CLI or the IDE, select a skill through `/skills` or a `$` mention. Claude Code documents invocation as `/skill-name`. Use the host's reload or new session procedure if the skill does not appear.
 
-Download a complete skill ZIP or the full kit from the [GitHub releases](https://github.com/mkisilenko/anyx-agent-kit/releases), or clone [mkisilenko/anyx-agent-kit](https://github.com/mkisilenko/anyx-agent-kit) and use the folders above. Check the release manifest before installing. A fresh project installation was verified in Claude Code 2.1.319 on an existing Windows machine: all eight skills were invoked from the newly extracted project folders, references loaded, and installed helpers produced synthetic artifacts. The run used project settings with the existing binary and subscription authentication. On that version, `--restricted` omitted project skills in the diagnostic run. This installation proof is separate from MCP authentication and hosted long-text recovery. See [validation evidence](validation.md).
+Download a complete skill ZIP or the full kit from the [GitHub releases](https://github.com/mkisilenko/anyx-agent-kit/releases), or clone [mkisilenko/anyx-agent-kit](https://github.com/mkisilenko/anyx-agent-kit) and use the folders above. Check the release manifest before installing.
+
+> **Archived documentation.** The alpha.3 ZIPs are unchanged point-in-time copies. Their `docs/` folder reflects 17 November 2026, including the earlier "OAuth blocked" status in `docs/public-beta.md`. For later connection evidence, use the current online [public-beta guide](https://github.com/mkisilenko/anyx-agent-kit/blob/main/docs/public-beta.md) and [validation record](https://github.com/mkisilenko/anyx-agent-kit/blob/main/docs/validation.md).
+
+A fresh project installation was verified in Claude Code 2.1.319 on an existing Windows machine: all eight skills were invoked from the newly extracted project folders, references loaded, and installed helpers produced synthetic artifacts. The run used project settings with the existing binary and subscription authentication. On that version, `--restricted` omitted project skills in the diagnostic run. This installation proof is separate from MCP authentication.
+
+Fresh sign-in consent on the same machine completed on 18 November 2026. On 19 November, native Claude Code 2.1.328 read synthetic test messages through that authenticated Anyx connection. A long Unicode message was reassembled exactly from two chunks. A 17 November sign-in attempt in the earlier CLI had failed; that history and the exact scope of both results are in [validation evidence](validation.md#authenticated-native-claude-code-session-18-to-19-november-2026). This kit pilot did not verify execution on other hosts or a new machine; each needs its own check.
 
 ## Connect and scope Anyx
 
@@ -112,6 +120,8 @@ Any truncation marker, including `truncated: true`, makes the affected field inc
 2. חברו את Anyx לפי מדריך MCP ובדקו שהחיבור פעיל.
 3. בחרו קבוצה, טווח זמן ושפה.
 4. הפעילו יכולת אחת על קבוצת הדגמה ובדקו את המקורות והתוצאה.
+
+כדאי להתחיל בעדכון פרויקט (`anyx-team-catchup`) או בבדיקת חומרים (`anyx-materials-review`). דשבורד ומצגת HTML מקומיים דורשים Python. וידאו מוגמר דורש Python ובנוסף את Hyperframes CLI הקיים, Node 22 ומעלה, FFmpeg/FFprobe ו־Chrome. קובצי ה־ZIP של הגרסה שומרים את התיעוד מ־17 בנובמבר; לראיות חיבור מאוחרות יותר השתמשו במדריך הבטא העדכני ברשת.
 
 פקודות הבדיקה המקומיות, מתוך תיקיית הערכה:
 

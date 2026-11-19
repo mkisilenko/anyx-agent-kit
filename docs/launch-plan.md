@@ -6,14 +6,19 @@
 
 The eight-skill MIT kit uses the existing Anyx MCP service. The [Anyx documentation repository](https://github.com/mkisilenko/docs), [MCP quickstart](https://docs.anyx.app/developers/mcp-quickstart) and [tool reference](https://docs.anyx.app/developers/mcp-tools) remain the connection and API sources.
 
-An authorized live text-read pilot completed on one existing host, with outputs retained privately. Separately, all eight skills were installed and invoked in a fresh Claude Code 2.1.319 project on the existing Windows machine. Five local HTTP integration tests exercised large Unicode recovery on pinned backend source. Authentication in that fresh CLI, hosted long-text recovery, support across clients and external destination writes retain their separate gates. Private content, identities and outputs are excluded from public launch assets.
+Evidence by date, each with its own scope (details in [validation](validation.md)):
 
-The owner authorized publication of `0.1.0-alpha.3` and preparation of the public beta in the chat on 17 November 2026. Complete the reviewed release within that scope and record its final revision, checks, package hashes and observed availability. Publication is not established until those checks succeed. The [public-beta guide](public-beta.md) uses alpha.3 as its download artifact and keeps release, participant activity and broader promotion separate.
+- **17 November 2026:** all eight skills were installed and invoked in a fresh Claude Code 2.1.319 project on an existing Windows machine; 69 local tests and five local long-text transport tests passed. An earlier authorized text-read pilot on one existing host stays private.
+- **18 to 19 November 2026:** on the same machine, fresh sign-in consent completed on 18 November, followed on 19 November by authenticated reads in native Claude Code 2.1.328 that recovered both expected synthetic test messages, including a 98,502-byte Unicode message reassembled exactly from two chunks. One installed catch-up skill read that context; eight installed skill invocations then produced reviewed drafts from it, and the coordinator ran the dashboard, deck and video helpers.
+
+Still open for this kit pilot: real WhatsApp capture through the kit, onboarding on a new machine, kit execution on other hosts, customer activation, outcomes and writes to destination systems. Private content, identities and outputs are excluded from public launch assets.
+
+The owner authorized publication of `0.1.0-alpha.3` and preparation of the public beta in the chat on 17 November 2026. The prerelease was published that day at 23:31:36 Asia/Jerusalem from source `1cef823`, and on 19 November all ten assets downloaded anonymously with matching sizes and SHA-256 values. It remains the current release; documentation updates after that date are not yet published. The release ZIPs are kept unchanged and still contain the 17 November documentation, so download guidance points readers to the current online beta and validation guides for later connection evidence. The [public-beta guide](public-beta.md) uses alpha.3 as its download artifact and keeps release, participant activity and broader promotion separate.
 
 ## Two practical starting uses
 
 1. **Project catch-up:** What changed, what was approved or withdrawn, and who actually accepted a next step? Return a short briefing and decision log with sources and coverage limits.
-2. **Materials review:** What items and units were requested, what was corrected, and what is missing before a supplier inquiry? Use this workflow only when the selected context contains a real materials request. An empty applicable result is valid.
+2. **Materials review:** What items and units were requested, what was corrected, and what is missing before a supplier inquiry? Use this workflow only when the selected context contains a real materials request. An empty applicable result is valid: no supported materials request was found in the reviewed window, and purchase needs stay unresolved because captured history is not a stock or demand record.
 
 A useful output answers the selected question, preserves missing information and passes a source check. A request or agent suggestion must not become a human commitment. Reported work remains distinct from independently verified execution.
 
@@ -51,7 +56,7 @@ Live-demo wording must name the tested host and scope. The [systems matrix](syst
 | **Derivative 2** | One existing EN or HE social message with the reviewed visual or video and guide link. | Existing social owner selects the slot. | Public post URL after publication, correct demo label and available attribution. A separate language or video post is another derivative. |
 | **Derivative 3** | Unallocated. | Existing content coordinator retains the slot. | No additional asset, outreach or schedule created by this plan. |
 
-If the launch week's allocation is occupied, reuse that allocation or hold this item. Owners share the same cap. The [public-beta owner handoff](../marketing/public-beta/README.md) adapts the existing deck, dashboard, video, visual and EN/HE drafts. It adds no new article, generated media, publication or schedule.
+If the launch week's allocation is occupied, reuse that allocation or hold this item. Owners share the same cap. The [public-beta owner handoff](../marketing/public-beta/README.md) adapts the existing deck, dashboard, video, visual and EN/HE drafts. The [19 November launch review package](../marketing/launch-20261119/README.md) adds review drafts for the site section, the existing article update and the one social slot, plus a frontend handoff. Neither adds a new article, generated media, publication or schedule. A proposed landing route stays proposed until its owner deploys it; until then, link the GitHub release and beta guide.
 
 Near one click repeat use follows account eligibility, connected groups, authenticated compatible MCP support, installed skills and initial group/time choice. Rendering and destination changes require their actual available tools. Keep these prerequisites near the relevant CTA.
 
@@ -71,8 +76,8 @@ Carry existing scoped authorization forward for routine work it covers. Resolve 
 
 ## בקצרה בעברית
 
-1. **פיילוט סגור:** שמונת הסקילים הותקנו והופעלו בפרויקט Claude Code חדש במחשב הקיים. הקריאה החיה במארח הקודם ובדיקות תעבורה מקומיות עברו בנפרד. חיבור MCP מאומת בפרויקט החדש, שליפה ארוכה מהשרת החי וכתיבה למערכת אחרת עדיין פתוחים.
+1. **פיילוט סגור:** ב־17 בנובמבר 2026 הותקנו והופעלו שמונת הסקילים בפרויקט Claude Code 2.1.319 חדש במחשב Windows קיים. אישור התחברות חדש הושלם באותו מחשב ב־18 בנובמבר, וב־19 בנובמבר נקראו ב־Claude Code 2.1.328 דרך החיבור המאומת הודעות בדיקה סינתטיות, כולל הודעה ארוכה שהורכבה במדויק משני חלקים. קליטת WhatsApp אמיתית דרך הערכה, מחשב חדש, הפעלת הערכה אצל מארחים אחרים וכתיבה למערכת אחרת עדיין פתוחים.
 2. **פתיחה מוגבלת:** 3–5 משתמשים. יעד מוצע: שלוש הפעלות ראשונות מועילות, עד עזרה נקודתית אחת לכל משתמש, ושני משתמשים חוזרים בתוך שבעה ימים. מציגים את מספר המתחילים בפועל.
 3. **השקה ציבורית:** המאמר הקיים כמקור, מקטע האתר והודעה חברתית כשני נגזרים. המקום השלישי פנוי. טעות מהותית או חסם התקנה חוזר עוצרים הרחבה; 20 מבקרים מדודים ללא הפעלה מאומתת מחייבים בדיקת המשפך.
 
-פרסום alpha.3 והכנת הבטא הציבורית אושרו בצ׳אט ב־17 בנובמבר 2026. מצב הפרסום נשען על אימות הגרסה וההורדות בפועל. [מדריך הבטא](public-beta.md) מרכז התקנה, בקשות פתיחה ומשוב. אין לפרסם תוכן מהפיילוט הפרטי.
+פרסום alpha.3 והכנת הבטא הציבורית אושרו בצ׳אט ב־17 בנובמבר 2026. הגרסה פורסמה באותו יום, וב־19 בנובמבר כל עשרת הקבצים הורדו ללא התחברות והתאימו לגודל ול־SHA-256 שפורסמו. [מדריך הבטא](public-beta.md) מרכז התקנה, בקשות פתיחה ומשוב. אין לפרסם תוכן מהפיילוט הפרטי.

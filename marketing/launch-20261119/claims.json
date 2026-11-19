@@ -1,0 +1,228 @@
+{
+  "schema": "anyx-agent-kit launch claims register",
+  "prepared": "2026-11-19",
+  "timezone": "Asia/Jerusalem",
+  "rules": [
+    "Use a claim publicly only when use is public, and only with its public_wording or a narrower paraphrase.",
+    "Keep every date. A newer result does not replace or rename an older asset or test.",
+    "private_review_only claims stay in the private review record and never enter site, blog, social or repository copy."
+  ],
+  "claims": [
+    {
+      "id": "release-alpha3",
+      "claim": "Public MIT prerelease v0.1.0-alpha.3 from source 1cef82347deb1e369d38091b83fa2e9974c48ca1 is the current release.",
+      "source_date": "2026-11-17T23:31:36+02:00",
+      "evidence_scope": "GitHub prerelease metadata. It is not a beta tag; no newer release exists.",
+      "use": "public",
+      "public_wording": "Anyx Agent Kit alpha.3, an MIT prerelease published on 17 November 2026.",
+      "source_doc": "docs/validation.md"
+    },
+    {
+      "id": "release-downloads",
+      "claim": "All ten alpha.3 assets downloaded anonymously and matched their published sizes and SHA-256; all nine ZIPs passed integrity checks.",
+      "source_date": "2026-11-19T13:17:00+02:00",
+      "evidence_scope": "The published files only. It does not cover documentation edits made after the release.",
+      "use": "public",
+      "public_wording": "On 19 November 2026 all ten release files downloaded without signing in and matched their published checksums.",
+      "source_doc": "docs/validation.md#release-download-check-19-november-2026"
+    },
+    {
+      "id": "local-tests",
+      "claim": "69 local tests and eight portable skill checks passed.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Local automated suite on the alpha.3 source. Not a live or customer test.",
+      "use": "public",
+      "public_wording": "69 local tests passed for alpha.3 (17 November 2026).",
+      "source_doc": "docs/validation.md"
+    },
+    {
+      "id": "fresh-project-install",
+      "claim": "All eight skills were installed in a fresh project and invoked in Claude Code 2.1.319.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Existing Windows machine with existing binary and subscription authentication. Not a new machine, OS or account.",
+      "use": "public",
+      "public_wording": "Installed and run in a fresh Claude Code project on an existing Windows machine (17 November 2026).",
+      "source_doc": "docs/validation.md#fresh-project-installation-17-november-2026"
+    },
+    {
+      "id": "oauth-history",
+      "claim": "A project-scoped Anyx OAuth attempt in Claude Code 2.1.319 failed with a loopback redirect mismatch.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Historical. Superseded as the current status by the 18 to 19 November session; kept as dated history.",
+      "use": "public",
+      "public_wording": "Documented only as dated history in validation.md. Do not present it as the current status.",
+      "source_doc": "docs/validation.md"
+    },
+    {
+      "id": "consent",
+      "claim": "Fresh human consent and automatic browser completion were confirmed.",
+      "source_date": "2026-11-18",
+      "evidence_scope": "Existing Windows machine. The 18 November run record assigns authentication and metadata to the original Claude Code 2.1.319 phase, followed by an update to 2.1.327. No 2.1.328 version is attached to this consent. PKCE, state and callback port were not inspected on the wire. No new sign-in on 19 November is claimed.",
+      "use": "public",
+      "public_wording": "Fresh sign-in consent completed on 18 November 2026, followed by authenticated reads in Claude Code 2.1.328 on 19 November.",
+      "source_doc": "docs/validation.md#authenticated-native-claude-code-session-18-to-19-november-2026"
+    },
+    {
+      "id": "authenticated-read",
+      "claim": "Authenticated reads recovered both expected synthetic messages.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "Native Claude Code 2.1.328, existing Windows machine, synthetic database fixtures, using the connection consented on 18 November. Not real WhatsApp capture, not a new machine. This kit pilot did not verify execution on other hosts; separate Anyx client evidence (organic-growth workstream) is outside this claim.",
+      "use": "public",
+      "public_wording": "On 19 November 2026, authenticated reads in Claude Code 2.1.328 recovered synthetic test messages.",
+      "source_doc": "docs/validation.md#authenticated-native-claude-code-session-18-to-19-november-2026"
+    },
+    {
+      "id": "long-text-reassembly",
+      "claim": "A 98,502-byte Unicode message reconstructed exactly in 65,535 + 32,967 byte chunks and matched its expected SHA-256, including Hebrew, emoji and a late correction.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "One synthetic message on one host in the same session as authenticated-read.",
+      "use": "public",
+      "public_wording": "A long Hebrew and emoji test message was reassembled exactly from two chunks.",
+      "source_doc": "docs/validation.md#authenticated-native-claude-code-session-18-to-19-november-2026"
+    },
+    {
+      "id": "skill-acquisition",
+      "claim": "One installed catch-up skill acquired its MCP context in the same native session.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "One acquisition by anyx-team-catchup on synthetic fixtures.",
+      "use": "public",
+      "public_wording": "An installed catch-up skill read that context itself in the same session.",
+      "source_doc": "docs/validation.md#authenticated-native-claude-code-session-18-to-19-november-2026"
+    },
+    {
+      "id": "eight-drafts",
+      "claim": "Eight real installed Skill invocations produced reviewed drafts using freshly verified context.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "Reused one acquisition. Not eight independent live reads.",
+      "use": "public",
+      "public_wording": "Eight installed skills then produced reviewed drafts from that same verified context.",
+      "source_doc": "docs/validation.md#authenticated-native-claude-code-session-18-to-19-november-2026"
+    },
+    {
+      "id": "pilot-artifacts",
+      "claim": "Installed helpers generated a dashboard, HTML presentation and an actual MP4 from the pilot.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "The coordinator ran the rendering helpers, not the restricted native model. Artifacts are private.",
+      "use": "public",
+      "public_wording": "Installed helpers, run by the test coordinator, produced a dashboard, an HTML deck and an MP4. These pilot files are not published.",
+      "source_doc": "docs/validation.md#authenticated-native-claude-code-session-18-to-19-november-2026"
+    },
+    {
+      "id": "pilot-content",
+      "claim": "Pilot fixture text, identifiers, accounts, groups, sources and the private dashboard, deck and video.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "Private pilot record held by the coordinator.",
+      "use": "private_review_only",
+      "public_wording": null,
+      "source_doc": null
+    },
+    {
+      "id": "public-video",
+      "claim": "The public example MP4 is 124 seconds, 1280x720, H.264, 24 fps, no audio, rendered with Hyperframes 0.9.61.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Synthetic J42 and J21/J22/J25 brief. Linking or preparing it is not a new render.",
+      "use": "public",
+      "public_wording": "A 124-second illustrative video rendered from the synthetic example brief (17 November 2026).",
+      "source_doc": "examples/rendered/video/brief.json"
+    },
+    {
+      "id": "public-example",
+      "claim": "The public example keeps J42 scope separate from materials for J21, J22 and J25.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Synthetic two-hour window, 2026-11-17 09:00 to 11:00 Asia/Jerusalem, partial coverage. Independent replay scenarios are separate and not one timeline.",
+      "use": "public",
+      "public_wording": "Illustrative, synthetic example. Not customer data.",
+      "source_doc": "examples/rendered/video/brief.json"
+    },
+    {
+      "id": "starter-workflows",
+      "claim": "The two starter workflows are anyx-team-catchup and anyx-materials-review.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Guidance in docs/public-beta.md.",
+      "use": "public",
+      "public_wording": "Start with a project catch-up or a materials review.",
+      "source_doc": "docs/public-beta.md"
+    },
+    {
+      "id": "artifact-limits",
+      "claim": "Dashboard and deck are local HTML snapshots whose helpers need Python but not the video toolchain; video needs Python plus an existing Hyperframes CLI, Node 22+, FFmpeg/FFprobe and Chrome.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Requirement statement, not a test result. Catch-up and materials review need none of these local tools.",
+      "use": "public",
+      "public_wording": "Dashboard and HTML deck helpers need Python. Video needs Python plus Hyperframes CLI, Node 22+, FFmpeg/FFprobe and Chrome.",
+      "source_doc": "README.md"
+    },
+    {
+      "id": "systems-candidates",
+      "claim": "Fifteen systems are API and authentication candidates, not native connectors.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Documentation mapping only.",
+      "use": "public",
+      "public_wording": "Fifteen systems are documented as API candidates, not built-in connectors.",
+      "source_doc": "docs/systems-compatibility.md"
+    },
+    {
+      "id": "workspace-sync",
+      "claim": "Workspace sync validates a proposal and performs no automatic destination writes.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Local helper behavior. No destination write has been tested.",
+      "use": "public",
+      "public_wording": "Workspace sync prepares an exact proposal for approval; it has no destination writer of its own.",
+      "source_doc": "docs/validation.md"
+    },
+    {
+      "id": "drafts-not-guarantees",
+      "claim": "The two starter workflows return drafts for review, and Anyx MCP is read-only. An external action needs a separate tool available in the host and a matching approval.",
+      "source_date": "2026-11-17",
+      "evidence_scope": "Skill instructions and the read-only Anyx MCP surface. The kit does not technically sandbox or restrict other host tools, so this is not a guarantee that nothing can be sent or written.",
+      "use": "public",
+      "public_wording": "The starter workflows return drafts for you to review. Anyx MCP is read-only; sending or updating anything needs a separate tool in your host and your approval.",
+      "source_doc": "docs/public-beta.md"
+    },
+    {
+      "id": "archive-docs-point-in-time",
+      "claim": "The public full ZIP (SHA-256 ce6a5e4d270943be2c289330e630d89d2b03abecbde42ee2947650ca97b50adb) matches the prepared local archive and still contains the 17 November docs/public-beta.md with the OAuth-blocked row.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "Release archives are point-in-time and are not repackaged. Later connection evidence lives only in the current online docs.",
+      "use": "public",
+      "public_wording": "Release ZIPs keep the documentation as of 17 November 2026. For later connection evidence, use the current online beta guide and validation record.",
+      "source_doc": "docs/public-beta.md"
+    },
+    {
+      "id": "empty-window",
+      "claim": "A materials review that finds no supported request in the reviewed window says nothing about stock, current demand or what to buy.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "Interpretation rule for partial captured history.",
+      "use": "public",
+      "public_wording": "No supported materials request was found in the reviewed window; purchase needs stay unresolved.",
+      "source_doc": "skills/anyx-materials-review/SKILL.md"
+    },
+    {
+      "id": "not-shown",
+      "claim": "Real WhatsApp ingestion through the kit, fresh-machine onboarding, execution on other hosts, customer activation, outcomes and live CRM writes.",
+      "source_date": "2026-11-19",
+      "evidence_scope": "Not demonstrated by this kit pilot. This does not describe separate Anyx client evidence from the organic-growth workstream.",
+      "use": "public",
+      "public_wording": "Not shown by this kit pilot: real WhatsApp capture through the kit, a new machine, execution on other hosts, customer results and writes to other systems.",
+      "source_doc": "docs/validation.md"
+    },
+    {
+      "id": "outcomes",
+      "claim": "Time saved, ROI, conversion, indexing, traffic, testimonials or LLM recommendation preference.",
+      "source_date": null,
+      "evidence_scope": "Unmeasured.",
+      "use": "do_not_claim",
+      "public_wording": null,
+      "source_doc": "docs/launch-plan.md"
+    },
+    {
+      "id": "landing-route",
+      "claim": "/en/agent-kit and /he/agent-kit exist.",
+      "source_date": null,
+      "evidence_scope": "Proposed only. Not in the route registry, not built, not deployed.",
+      "use": "do_not_claim",
+      "public_wording": null,
+      "source_doc": "marketing/launch-20261119/FRONTEND-HANDOFF.md"
+    }
+  ]
+}

@@ -2,17 +2,17 @@
 
 <img src="../assets/brand/anyx-logo.png" width="80" height="80" alt="Anyx logo">
 
-**TLDR:** Start with a sourced project catch-up or a materials review. Install the skills, connect Anyx MCP, then choose one group and a time window. The public-beta package is prepared around alpha.3. Release verification and launch activity are recorded separately.
+**TLDR:** Start with a sourced project catch-up or a materials review. Install the skills, connect Anyx MCP, then choose one group and a time window. The public beta uses the alpha.3 release. Release checks, the authenticated test session and launch activity are recorded separately.
 
 ## Beta status
 
 | Item | Status |
 | --- | --- |
-| Download artifact | [v0.1.0-alpha.3](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3), selected for this beta. Check its release metadata and checksum manifest before installing. |
+| Download artifact | [v0.1.0-alpha.3](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3), published 17 November 2026 and selected for this beta. On 19 November 2026 all ten assets downloaded anonymously and matched their published sizes and SHA-256 values. Check the checksum manifest before installing. The ZIPs keep this guide as of 17 November 2026, including its earlier "OAuth blocked" row; this online guide and [validation](validation.md) carry the later connection evidence. |
 | Public-beta materials | Prepared. This guide, two starter requests, a feedback format and a cohort ledger are included. |
 | Participants and public promotion | Not started by this package. No users, activations or repeat-use results are claimed. |
-| Fresh Claude Code connection | Skill installation passed, but new Anyx OAuth sign-in is blocked by a loopback redirect mismatch in the observed test. Hosted long-text recovery through that client is not verified. See [validation](validation.md) before starting this route. |
-| Readiness evidence | See [validation](validation.md) for the actual tested hosts, installation and transport checks. Avoid assuming compatibility with another host. |
+| Claude Code connection | Tested on one existing Windows machine: project installation in 2.1.319 on 17 November 2026; fresh sign-in consent completed on 18 November; authenticated reads of synthetic test messages in native 2.1.328 on 19 November 2026, including a long message reassembled exactly from two chunks. See [validation](validation.md#authenticated-native-claude-code-session-18-to-19-november-2026). |
+| Not shown by this kit pilot | Real WhatsApp capture through the kit, a new machine, kit execution on other hosts, customer activation and writes to other systems. Check another host yourself before relying on it. |
 
 The beta uses an alpha-versioned download. There is no separate `beta.1` release implied by this guide. [Target alpha.3 release](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3).
 
@@ -23,9 +23,9 @@ The beta uses an alpha-versioned download. There is no separate `beta.1` release
 3. Confirm skill discovery in the actual host and check the imported Anyx tools. Authentication and skill installation are separate checks.
 4. Choose one group, timezone and time window. Begin with a read-only workflow and review its sources.
 
-The verified installation route is a fresh project in Claude Code 2.1.319 on an existing Windows machine. All eight skills were invoked from that project's installed folders. Authentication to Anyx is a separate step; another host or a new machine needs its own check.
+The verified installation route is a fresh project in Claude Code 2.1.319 on an existing Windows machine (17 November 2026). All eight skills were invoked from that project's installed folders. Authentication to Anyx is a separate step: fresh consent on the same machine completed on 18 November, followed by authenticated reads in native Claude Code 2.1.328 on 19 November. Another host or a new machine needs its own check.
 
-Repeat use can start from a saved request after this setup. Dashboards, presentations and video need an available renderer. Updates to another system need its own connector, record mapping and matching authorization.
+Repeat use can start from a saved request after this setup. The two starter workflows use read-only Anyx MCP tools and return drafts for you to review. The skills instruct the agent not to send or update anything, but they do not restrict other tools in your host; any external action needs a separate available tool and your approval for that action. Dashboards and presentations are local HTML snapshots whose helpers need Python. A finished video needs Python plus an existing Hyperframes CLI, Node 22 or later, FFmpeg/FFprobe and Chrome. Updates to another system need its own connector, record mapping and matching authorization.
 
 ## Two first requests
 
@@ -56,7 +56,7 @@ Prepare a supplier inquiry draft only if the information supports it.
 Do not invent a request when none appears, and do not send the draft.
 ```
 
-An applicable result with no confirmed materials request is useful. It should state the scope and missing information instead of filling in a fictional list.
+An applicable result with no confirmed materials request is useful. It should say that no supported materials request was found in the reviewed window, state the scope and missing information, and leave purchase needs unresolved instead of filling in a fictional list. Partial captured history is not a record of stock or current demand.
 
 ## What to check in the result
 
@@ -69,7 +69,7 @@ For long text, the host needs the actual reference-mode arguments and recovery t
 
 ## Demonstrations
 
-These examples use fictional group content:
+These 17 November 2026 alpha.3 examples use fictional group content. Private artifacts from later pilots are not published here.
 
 - [Dashboard HTML](../examples/rendered/dashboard.html)
 - [Presentation HTML](../examples/rendered/presentation.html)
@@ -117,10 +117,10 @@ Proposed gates are three useful first outputs with at most one direct help inter
 
 ## Launch through existing owners
 
-Use the existing supplier-inquiry article as the weekly source. The site section and one EN or HE social message use two derivative slots. Keep the third slot unallocated and reuse the current owners and queues. [Owner handoff and short copy](../marketing/public-beta/README.md) are prepared for those owners, not scheduled or published posts.
+Use the existing supplier-inquiry article as the weekly source. The site section and one EN or HE social message use two derivative slots. Keep the third slot unallocated and reuse the current owners and queues. [Owner handoff and short copy](../marketing/public-beta/README.md) and the [19 November launch review package](../marketing/launch-20261119/README.md) are prepared for those owners, not scheduled or published posts.
 
 Record public release availability, website deployment, social publication, installation, first useful output, repeat use and attribution as separate results. Missing measurement is `UNKNOWN`, not zero. Follow the [launch plan](launch-plan.md) and [authorization boundaries](automation-and-approvals.md).
 
 ## בקצרה בעברית
 
-מתחילים בעדכון פרויקט או בבדיקת חומרים: מתקינים, מחברים Anyx MCP ובוחרים קבוצה וטווח זמן. בודקים מקורות לפני שימוש בתוצאה. חומרי הבטא מוכנים סביב alpha.3, אך משתתפים, שימוש חוזר ופרסום בערוצים הם תוצאות נפרדות. משוב ציבורי כולל רק פרטי תקלה נקיים ממידע פרטי.
+מתחילים בעדכון פרויקט או בבדיקת חומרים: מתקינים, מחברים Anyx MCP ובוחרים קבוצה וטווח זמן. בודקים מקורות לפני שימוש בתוצאה. הבטא משתמשת בגרסת alpha.3 שפורסמה ב־17 בנובמבר 2026. אישור התחברות חדש הושלם ב־18 בנובמבר, וב־19 בנובמבר נקראו הודעות בדיקה סינתטיות דרך החיבור המאומת ב־Claude Code 2.1.328 במחשב Windows קיים, כולל הודעה ארוכה שהורכבה במדויק משני חלקים. משתתפים, שימוש חוזר ופרסום בערוצים הם תוצאות נפרדות. משוב ציבורי כולל רק פרטי תקלה נקיים ממידע פרטי.
