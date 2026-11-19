@@ -37,11 +37,11 @@
 >
 > https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3
 
-About 258 characters (Codex to recount) with the link counted as 23. Video is deliberately left out of the short post because it needs extra local tools. The image carries the synthetic label; the post text stays under the limit without it.
+Measured conservative URL-weighted upper bound: 258 characters, under the 280 preparation target. This is a preparation check, not provider acceptance. Video is deliberately left out of the short post because it needs extra local tools. The image carries the synthetic label; the post text stays under the limit without it.
 
 ## Visual instructions (reusable for any of the four alternatives)
 
-- **Source:** `social-card.html` in the local review package. Export the EN card for an English post and the HE card for a Hebrew post. LinkedIn: 1200×627. X: 1600×900. The four PNG exports are planned for Codex after this correction pass; they are not exported yet.
+- **Source:** `social-card.html` in the local review package. Export the EN card for an English post and the HE card for a Hebrew post. LinkedIn: 1200×627. X: 1600×900. Codex has exported all four PNGs (`card-li-en.png`, `card-li-he.png` at 1200×627; `card-x-en.png`, `card-x-he.png` at 1600×900), with the original logo and content bounds checked. They are private review assets: not published and not included in any existing release archive.
 - **Content:** the original Anyx logo, unchanged and proportional, with "Anyx Agent Kit"; the headline; the flow "Group context → Reviewed brief → Dashboard · Deck · Video · Proposed update"; one sourced line from the public example (`J25: two F20 boxes, pack size unknown · S2`); and the label "Illustrative, synthetic data".
 - **Alternative visual:** a frame from the public 124-second MP4 (17 November 2026), labeled the same way. Do not use pilot screenshots or media. A frame is not a new render.
 - **Alt text:** "Anyx Agent Kit card. A WhatsApp group's messages become a reviewed brief with source references, then a dashboard, deck, video or proposed update. Example line from synthetic data: J25 two F20 boxes, pack size unknown, source S2."

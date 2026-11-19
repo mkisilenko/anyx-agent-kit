@@ -35,7 +35,7 @@ The steps above work with any compatible AI app connected to Anyx MCP. The [Anyx
 
 Check the result against its sources, especially the newest correction, before you use the draft. If no supported materials request was found in the reviewed window, that is the answer for that window only. It does not show stock or current need, so the purchase question stays open until someone checks them.
 
-This kit pilot installed and ran the skills in a fresh Claude Code project on 17 November 2026. Fresh connection consent completed on 18 November, and on 19 November the skills read synthetic test messages through the authenticated connection in Claude Code 2.1.328. The pilot did not verify execution on other hosts.
+This kit pilot installed and ran the skills in a fresh Claude Code project on 17 November 2026. Fresh connection consent completed on 18 November, and on 19 November authenticated reads in Claude Code 2.1.328 recovered synthetic test messages. The pilot did not verify execution on other hosts.
 
 The kit is in public beta. You need an Anyx account with connected groups and an agent host that supports Agent Skills and authenticated MCP. Catch-up and materials review need nothing else. Optional dashboard and HTML deck helpers need Python; video also needs an existing Hyperframes CLI, Node 22 or later, FFmpeg/FFprobe and Chrome.
 

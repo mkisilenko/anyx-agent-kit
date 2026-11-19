@@ -30,11 +30,11 @@
 >
 > https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3
 
-Under 280 characters with the link counted as 23. Video is left out of the short post because it needs extra local tools.
+Measured conservative URL-weighted upper bound: 217 characters, under the 280 preparation target. This is a preparation check, not provider acceptance. Video is left out of the short post because it needs extra local tools.
 
 ## Hebrew visual notes
 
-- Export the HE card from `social-card.html` (RTL layout, same dimensions as English).
+- HE cards exported by Codex from `social-card.html` (RTL layout, same dimensions as English): `card-li-he.png` 1200×627 and `card-x-he.png` 1600×900. Private review assets, not published and not in any release archive.
 - Label on the image: ״להמחשה, נתונים סינתטיים״.
 - Alt text: ״כרטיס Anyx Agent Kit. ההודעות בקבוצת וואטסאפ הופכות לסיכום שנבדק עם הפניות למקורות, ומשם לדשבורד, מצגת, סרטון או הצעת עדכון. שורה לדוגמה מנתונים סינתטיים: J25, שתי קופסאות F20, גודל האריזה לא ידוע, מקור S2.״
 - The beta guide is English; the Hebrew post links the release page.

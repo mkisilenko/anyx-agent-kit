@@ -9,9 +9,10 @@
 | Release | [v0.1.0-alpha.3](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3), published 17 November 2026, current. Assets verified by anonymous download on 19 November. |
 | Kit documentation | Updated on local branch `claude/kit-launch-20261119` from source `1cef823`. Not pushed, not merged and not public. Public `main` still shows the 17 November OAuth blocker until this update merges. |
 | Release body | Correction proposed in [release-notes-draft.md](release-notes-draft.md). The live release is unchanged. |
-| Landing page | Content drafts plus a local design preview in the separate review workspace. Not implemented in the site. Integration waits for the current frontend RC to close. |
+| Landing page | Content drafts plus a local design preview in the separate review workspace. Codex's final browser checks of the preview passed (EN/HE × dark/light × 390/1440). Not implemented in the site. Integration by the existing frontend owner waits for the current frontend RC to close. |
 | Blog | One additive section per language for the existing article, mapped to exact headings in the blog MDX source at `main` `06f0b69`. Not applied. |
-| Social | EN/HE and LinkedIn/X alternatives for one slot. Not sent or scheduled. Card PNG exports are planned for Codex and not yet produced. |
+| Social | EN/HE and LinkedIn/X alternatives for one slot. Not sent or scheduled. Codex exported the four card PNGs (LinkedIn 1200×627, X 1600×900, EN/HE) as private review assets; they are not published and not part of any release archive. |
+| Final source review | Independent final review pending, after the 19 November blog wording correction. Not yet approved. |
 | Release archives | Kept as published. They contain the 17 November documentation; current guidance tells readers to use the online beta and validation guides for later evidence. No repackaging or version bump. |
 
 ## Review order
