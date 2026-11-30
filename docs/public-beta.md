@@ -1,10 +1,12 @@
-# Anyx Agent Kit public beta
+# Anyx Agent Kit public beta (historical record)
 
 <img src="../assets/brand/anyx-logo.png" width="80" height="80" alt="Anyx logo">
 
-**TLDR:** Start with a sourced project catch-up or a materials review. Install the skills, connect Anyx MCP, then choose one group and a time window. The public beta uses the alpha.3 release. Release checks, the authenticated test session and launch activity are recorded separately.
+> **Historical compatibility entry.** For current onboarding, use the [stable getting-started guide](getting-started.md). This page keeps the November 2026 alpha.3 beta record and its dated pilot details for reference. Its statuses describe 17–19 November 2026, not today. The installation steps below are superseded by [getting started](getting-started.md) and [installation](installation.md).
 
-## Beta status
+**TLDR:** This was the guide for the alpha.3-based public beta: install the skills, connect Anyx MCP, then choose one group and a time window and start with a sourced project catch-up or a materials review. The release checks, the authenticated test session and launch activity were recorded separately.
+
+## Beta status (as recorded in November 2026)
 
 | Item | Status |
 | --- | --- |
@@ -16,7 +18,7 @@
 
 The beta uses an alpha-versioned download. There is no separate `beta.1` release implied by this guide. [Target alpha.3 release](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3).
 
-## Start here
+## Start here (historical; see the [stable guide](getting-started.md))
 
 1. Follow the [installation guide](installation.md). Preserve each complete skill folder and check the release manifest.
 2. Connect an eligible [Anyx](https://anyx.app) account whose intended groups are already connected, using the [MCP quickstart](https://docs.anyx.app/developers/mcp-quickstart).
@@ -96,7 +98,9 @@ Installation or first-use help needed:
 
 Do not include credentials, content references, raw group or message identifiers, customer conversations, screenshots of private groups, original attachments or private artifact files. Reproduce with synthetic text when possible. Keep private evidence in the authorized private workspace and share only an aggregate result publicly.
 
-## First beta cohort
+## First beta cohort (historical proposal)
+
+The stable launch no longer waits for this cohort. It is kept as a post-launch learning and measurement idea; see the [launch plan](launch-plan.md).
 
 The proposed learning cohort is three to five actual starters. A starter begins installation or first use. An invitation, download or page visit is not a start.
 
@@ -115,12 +119,14 @@ For each starter, record a pseudonymous ID, host/version, installation result, f
 
 Proposed gates are three useful first outputs with at most one direct help intervention each, and two users returning for a new useful request within seven days. State the actual starter denominator. These are learning targets, not measured product outcomes. Any critical semantic error, or the same installation blocker twice, pauses expansion for a fix.
 
-## Launch through existing owners
+## Launch through existing owners (historical)
+
+The current stable package is [marketing/launch-20261130](../marketing/launch-20261130/README.md). The text below describes the earlier plan.
 
 Use the existing supplier-inquiry article as the weekly source. The site section and one EN or HE social message use two derivative slots. Keep the third slot unallocated and reuse the current owners and queues. [Owner handoff and short copy](../marketing/public-beta/README.md) and the [19 November launch review package](../marketing/launch-20261119/README.md) are prepared for those owners, not scheduled or published posts.
 
 Record public release availability, website deployment, social publication, installation, first useful output, repeat use and attribution as separate results. Missing measurement is `UNKNOWN`, not zero. Follow the [launch plan](launch-plan.md) and [authorization boundaries](automation-and-approvals.md).
 
-## בקצרה בעברית
+## בקצרה בעברית (רשומה היסטורית; להתחלה עדכנית ראו [getting-started](getting-started.md))
 
 מתחילים בעדכון פרויקט או בבדיקת חומרים: מתקינים, מחברים Anyx MCP ובוחרים קבוצה וטווח זמן. בודקים מקורות לפני שימוש בתוצאה. הבטא משתמשת בגרסת alpha.3 שפורסמה ב־17 בנובמבר 2026. אישור התחברות חדש הושלם ב־18 בנובמבר, וב־19 בנובמבר נקראו הודעות בדיקה סינתטיות דרך החיבור המאומת ב־Claude Code 2.1.328 במחשב Windows קיים, כולל הודעה ארוכה שהורכבה במדויק משני חלקים. משתתפים, שימוש חוזר ופרסום בערוצים הם תוצאות נפרדות. משוב ציבורי כולל רק פרטי תקלה נקיים ממידע פרטי.

@@ -2,13 +2,37 @@
 
 **TLDR:** Alpha.3 passed 69 local tests and eight portable skill checks (17 November 2026). Fresh project installation invoked all eight skills in Claude Code 2.1.319 on an existing Windows machine (17 November). Fresh sign-in consent on that machine completed on 18 November. On 19 November, authenticated reads in native Claude Code 2.1.328 recovered synthetic test messages and reassembled one long Unicode message exactly from two chunks. Each scope below keeps its own date and limits.
 
+## Stable v1.0.0 preparation note, 30 November 2026
+
+The kit source was prepared as `1.0.0` on 30 November 2026 (manifest version and documentation only; no skill, helper, test, brand-asset or workflow change was made by that preparation). The 69 alpha.3 tests ran on 17 November 2026 and the authenticated synthetic pilot ran on 18–19 November 2026 against the alpha.3 kit; those results below are not relabeled as v1.0.0 results. The preparation checks are recorded in the next section as a dated snapshot. At that preparation boundary the writer had performed no v1.0.0 tag, release, publication or deployment. A stable release uses a new tag and newly packaged archives, and never alters alpha.3 or its published checksums. Source, review and package identity for a release belong to the coordinator's release record and the attached published release.
+
+## Writer-preparation snapshot, 30 November 2026
+
+This is a writer-preparation snapshot dated 30 November 2026, taken on the v1.0.0 preparation worktree based on `9f8e39615e73d012f42c94de04627fae4f9b13b6`, before the coordinator records final source identity, package hashes and exact-head independent review. Those later records belong to the coordinator's release record and the attached published release when one exists. These are local checks, not production, publication or a fresh MCP authentication test.
+
+| Check | Observed result |
+| --- | --- |
+| Structure validator | Passed all eight skills. |
+| Full unittest run | 69 cases in 25.491 seconds: 67 passed and two browser-dependent cases were skipped because this worktree had no local puppeteer dependency path. No code failures. |
+| Selected browser/PDF/watchdog re-run | The two skipped cases passed in 4.592 seconds using an existing read-only public test dependency supplied through `ANYX_PRINT_PUPPETEER`. Nothing was installed or copied. |
+| Unique case count | 69 unique cases passed across the suite plus the selected re-run. The initial run was not 69/69 without skips, and the two re-run cases are not additional distinct cases. |
+| Unchanged baseline | The unchanged base `9f8e396` separately passed 69/69 in 43.168 seconds. It does not replace the split result above. |
+| Private landing preview QA | Eight states (English and Hebrew, dark and light, 390 and 1440 pixel widths), six interaction checks, zero observed JavaScript errors and zero attempted external requests. The original logo hash was unchanged. This is local preview QA only: not proof of the real site's deployment, human screen-reader acceptance or every browser. |
+| Social card exports | Four private PNG exports were rendered with exact dimensions and child-content bounds checks passed: LinkedIn English and Hebrew at 1200×627, X English and Hebrew at 1600×900. They are prepared assets, not published posts. |
+| Packaging, first pass | At the preparation point, nine ZIPs passed CRC. All eight per-skill ZIP hashes match alpha.3 because skills and runtime are unchanged. These are preparation-point facts, not final attached release identities; no first-pass size or hash is recorded here as final. |
+| Upstream documentation | The official MCP tools and quickstart pages were fetched on 30 November 2026; normalized hashes match the pinned sources, with no drift. This does not mean every client was newly tested. |
+
+Runtime, helpers, tests, branding and workflows are unchanged. No new video or presentation render was made for this snapshot. Frontend implementation is separately in progress and not deployed; public availability is not established by the kit writer, and blog implementation is separately coordinated. No v1.0.0 tag, release, publication or deployment had been performed by the writer at this dated preparation boundary.
+
+Everything from here to the end is dated evidence for the alpha.3 kit and its pilots, and stays as recorded.
+
 Local and release checks were reviewed on 17 November 2026, Asia/Jerusalem. The authenticated-session and release-download sections were added on 19 November 2026. All shipped conversations, projects, external records and media demos are synthetic. Live-read evidence is summarized without group identities, message content, account details or private artifacts.
 
-The owner authorized alpha.3 publication and public-beta preparation. The [alpha.3 prerelease](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3) was published on 17 November 2026 at 23:31:36 Asia/Jerusalem from source `1cef82347deb1e369d38091b83fa2e9974c48ca1`. It remains the current release.
+The owner authorized alpha.3 publication and public-beta preparation. The [alpha.3 prerelease](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3) was published on 17 November 2026 at 23:31:36 Asia/Jerusalem from source `1cef82347deb1e369d38091b83fa2e9974c48ca1`. It is a prerelease and a historical published snapshot, not the stable kit.
 
 ## Release download check, 19 November 2026
 
-At 13:17 Asia/Jerusalem, all ten alpha.3 release assets downloaded without signing in and matched their published sizes and SHA-256 values. All nine ZIP archives passed integrity checks. This confirms the published files. It does not publish or verify any later documentation change. The downloaded full-kit ZIP's SHA-256 (`ce6a5e4d270943be2c289330e630d89d2b03abecbde42ee2947650ca97b50adb`) matches the prepared archive exactly, so its `docs/public-beta.md` still shows the 17 November "OAuth blocked" row. The archives are kept unchanged as point-in-time copies; this online record and the online [public-beta guide](public-beta.md) carry the later connection evidence.
+At 13:17 Asia/Jerusalem, all ten alpha.3 release assets downloaded without signing in and matched their published sizes and SHA-256 values. All nine ZIP archives passed integrity checks. This confirms the published files. It does not publish or verify any later documentation change. The downloaded full-kit ZIP's SHA-256 (`ce6a5e4d270943be2c289330e630d89d2b03abecbde42ee2947650ca97b50adb`) matches the prepared archive exactly, so its `docs/public-beta.md` still shows the 17 November "OAuth blocked" row. The archives are kept unchanged as point-in-time copies; this online record carries the later connection evidence, and the [getting-started guide](getting-started.md) is the current onboarding.
 
 ## Authenticated native Claude Code session, 18 to 19 November 2026
 
@@ -20,7 +44,7 @@ At 13:17 Asia/Jerusalem, all ten alpha.3 release assets downloaded without signi
 | Long text | A 98,502-byte Unicode message, including Hebrew, emoji and a late correction, was reassembled exactly from two chunks of 65,535 and 32,967 bytes. Its SHA-256 matched the expected value. |
 | Installed skill acquisition | One installed `anyx-team-catchup` skill acquired its MCP context in that native session. |
 | Workflow drafts | Eight real invocations of installed skills produced drafts from that freshly verified context. The coordinator reviewed those drafts after they were produced. They reused one acquisition and are not eight independent live reads. |
-| Artifacts | Installed helpers generated a dashboard, an HTML presentation and an actual MP4. The coordinator ran the rendering helpers; the restricted native model did not run every renderer on its own. |
+| Artifacts | Installed helpers generated a private dashboard, a six-slide HTML deck and a final 132-second MP4. The coordinator ran the rendering helpers; the restricted native model did not run every renderer on its own. These private outputs are not the public 124-second example and not a render for any later launch. |
 
 The test data were synthetic fixtures held in the service database. This session therefore does not show real WhatsApp capture, onboarding on a new machine, kit execution on other hosts, customer activation, outcomes or writes to a CRM or other destination. Messages, identifiers, account details and private artifacts from this session are not published; only the aggregate results above are public. The public dashboard, deck and 124-second MP4 below remain the 17 November examples.
 
