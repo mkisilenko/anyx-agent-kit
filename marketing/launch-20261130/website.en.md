@@ -131,7 +131,7 @@ Link: **Full validation record** → `docs/validation.md`.
 
 H2: **Install and connect**
 
-1. **Get the kit.** Clone the public repository. (After publication: download the `v1.0.0` release and check its checksum manifest.) The only release published today is the older alpha.3 prerelease, which is not the stable kit.
+1. **Get the kit.** Clone the current public repository, or select a verified published archive and its checksum from the [GitHub Releases page](https://github.com/mkisilenko/anyx-agent-kit/releases). The alpha.3 prerelease (17 November 2026) is a dated historical snapshot, not the stable kit.
 2. **Install the skill folders.** Claude Code: `.claude/skills/<skill-name>/` in a project or `~/.claude/skills/`. Codex: `.agents/skills/`. Keep each folder complete. *Needs:* a host that supports Agent Skills.
 3. **Connect Anyx MCP.** *Needs:* an eligible Anyx account with connected groups and authenticated Streamable HTTP MCP in the host. Follow the [MCP quickstart](https://docs.anyx.app/developers/mcp-quickstart).
 4. **Choose a group and time window.** Run one of the two first requests and open the sources.
@@ -144,7 +144,7 @@ Links: Getting started guide and installation guide (after the kit docs merge, o
 
 - **Which AI hosts work?** This kit's pilot ran in Claude Code on one Windows machine: installation in 2.1.319 and authenticated reads in 2.1.328. Codex documents a skills folder too, but the pilot has not verified execution there or on other hosts. Check your host before relying on it.
 - **What has not been verified?** The 19 November pilot used synthetic test messages held in the service database. It did not show real WhatsApp ingestion through this kit, a new machine or OS, other hosts, writes to a CRM or other destination, the OAuth wire fields, customer results, traffic or recommendations by language models. These limit what is claimed; they are not extra prerequisites for trying the two starters.
-- **Is v1.0 available yet?** (Preview only; remove or replace after publication.) Not from this preview. No v1.0.0 tag, archive or site page exists until publication is approved. The alpha.3 prerelease stays as published.
+- **Is v1.0 available yet?** (Preview only; remove or replace after publication.) Not from this preview. Stable 1.0 source and local packages exist, but no public v1.0 release or deployed Agent Kit page is evidenced yet. The alpha.3 prerelease stays as published.
 - **Does it send messages or update my CRM?** Anyx MCP is read-only, and the two starter workflows return drafts for review. The kit does not control other tools in your host: sending or updating needs a separate available tool and your approval for that action. Workspace sync prepares an exact proposal; carrying it out needs a destination connector and your separate approval. The fifteen systems in the compatibility matrix are API candidates, not built-in connectors.
 - **Is the dashboard live?** No. The dashboard and deck are local HTML snapshots of one reviewed brief. Their helpers need Python; video needs the toolchain listed under Install.
 - **What does it cost?** The kit code is MIT-licensed. Using it with Anyx needs an eligible Anyx account; see [pricing](https://anyx.app/pricing) for plans.

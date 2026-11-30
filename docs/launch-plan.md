@@ -16,7 +16,7 @@ The eight-skill MIT kit uses the existing Anyx MCP service. The [Anyx documentat
 | Item | Status |
 | --- | --- |
 | Source | Kit manifest and documentation prepared as `1.0.0` on a local branch for the owner's review. |
-| Package | None built or published for this candidate. |
+| Package | Local archives may be built and checked before approval; approval applies to **publication**. The final commit, package names, sizes, checksums and independent-review result are recorded in the coordinator's external release record and attached release evidence, not in this document. Each per-skill distribution now carries an MIT `LICENSE` resource. |
 | Tag and release | No `v1.0.0` tag or release exists. [v0.1.0-alpha.3](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3) remains the latest published prerelease. |
 | Site route | Proposed only. The existing frontend workstream, which released its organic-site MCP, Learn and connect work on 29 November 2026, exclusively owns real frontend implementation on its own fresh base. This repository does not touch it, so the earlier wait for that work's release candidate no longer applies. |
 | Launch package | [marketing/launch-20261130](../marketing/launch-20261130/README.md): prepared and unpublished. The [19 November package](../marketing/launch-20261119/README.md) remains as a dated record. |
@@ -27,7 +27,8 @@ Alpha.3 is never retagged, its assets are never replaced and its published check
 
 Each item keeps its own scope (details in [validation](validation.md)). None is a v1.0.0 test result.
 
-- **17 November 2026:** the alpha.3 prerelease was published; all eight skills were installed and invoked in a fresh Claude Code 2.1.319 project on an existing Windows machine; 69 local tests and five local long-text transport tests passed on alpha.3. A separate earlier text-read pilot stays private.
+- **17 November 2026:** the alpha.3 prerelease was published; all eight skills were installed and invoked in a fresh Claude Code 2.1.319 project on an existing Windows machine; 69 local kit tests passed on alpha.3. A separate earlier text-read pilot stays private.
+- **17 November 2026, separate backend tests:** five local long-text transport tests ran against backend source `ff9047892982951e5e891c22386d492b80170e3c`. They are not kit tests, are separate from the 69 kit tests and from the 18 to 19 November authenticated synthetic pilot, and did not prove the then-hosted server or customer WhatsApp ingestion.
 - **18 to 19 November 2026:** on the same machine, fresh consent completed on 18 November in the original 2.1.319 phase, followed on 19 November by authenticated reads in native Claude Code 2.1.328 that recovered both expected synthetic messages. One 98,502-byte Unicode message was reassembled exactly from 65,535 + 32,967 byte chunks with a full SHA-256 match. One installed catch-up skill acquired the context; eight actual skill invocations produced reviewed drafts from it. The coordinator ran helpers for a private dashboard, six-slide HTML deck and 132-second MP4.
 
 Not established by those pilots: real WhatsApp ingestion through this kit, a new OS or machine, all hosts, live CRM writes, direct OAuth wire fields, per-request deployment attestation, customer outcomes, traffic, indexing and language-model recommendations. These limit the wording of claims; they are not prerequisites for releasing a scoped utility. Private content, identities and outputs are excluded from all launch assets.
@@ -36,8 +37,8 @@ Not established by those pilots: real WhatsApp ingestion through this kit, a new
 
 These are the real gates. Nothing is published until all of them are met.
 
-1. **Exact-source review.** An independent review of the final exact source, after the last edit.
-2. **Actual packaging checks.** The validator, test suite and package build run on that source, with the results, dates and revision recorded in [validation](validation.md). Archives, manifest and checksums are inspected, including the original logo bytes.
+1. **Exact-source review.** An independent review of the final exact source, after the last edit. The final commit and hash are required in the external coordinator release record or attached release evidence; a Git source document cannot contain its own commit hash.
+2. **Actual packaging checks.** The validator, test suite and a fresh package build run on that source. Results, dates and revision are recorded in [validation](validation.md) for dated scopes and in the attached release evidence for the final identity. Archives, manifest, CRC and checksums are inspected, including the original logo bytes and the preserved MIT notice in each skill archive.
 3. **Final preview.** The site design and copy are previewed in the owner's workflow before anything goes live.
 4. **Explicit approval.** The owner approves each of: the new tag and release, any merge, any site deployment and any social or blog publication. Approval for one step does not extend to another.
 
@@ -90,4 +91,4 @@ Preserve the existing directory queue, three-item pending approval cap, one sour
 
 ## בקצרה בעברית
 
-הערכה היציבה 1.0.0 מוכנה מקומית בלבד ועדיין לא פורסמה: אין תג, ארכיון או גרסה. פרסום יצור תג **חדש** וארכיונות חדשים עם תיעוד מעודכן, ולעולם לא ישנה את alpha.3 או את ה־checksums שלה. השערים האמיתיים: סקירה בלתי תלויה של הקוד המדויק, בדיקות אריזה בפועל, תצוגה מקדימה אחרונה ואישור מפורש של הבעלים. ספירת מתחילים ושימוש חוזר נמדדים אחרי ההשקה ואינם תנאי לה. החבילה המוכנה: [marketing/launch-20261130](../marketing/launch-20261130/README.md). המאמר הקיים הוא המקור, ומקטע האתר וההודעה החברתית הם שני נגזרים; המקום השלישי פנוי. תוכן פרטי מהפיילוט אינו מפורסם.
+הערכה היציבה 1.0.0 בהכנה ועדיין לא פורסמה ציבורית; האישור חל על הפרסום. זהות הקומיט, החבילות והסקירה הסופיים נרשמים ברישום השחרור החיצוני של המתאם. פרסום יצור תג **חדש** וארכיונות חדשים עם תיעוד מעודכן, ולעולם לא ישנה את alpha.3 או את ה־checksums שלה. השערים האמיתיים: סקירה בלתי תלויה של הקוד המדויק, בדיקות אריזה בפועל, תצוגה מקדימה אחרונה ואישור מפורש של הבעלים. ספירת מתחילים ושימוש חוזר נמדדים אחרי ההשקה ואינם תנאי לה. החבילה המוכנה: [marketing/launch-20261130](../marketing/launch-20261130/README.md). המאמר הקיים הוא המקור, ומקטע האתר וההודעה החברתית הם שני נגזרים; המקום השלישי פנוי. תוכן פרטי מהפיילוט אינו מפורסם.

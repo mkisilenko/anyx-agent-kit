@@ -49,9 +49,9 @@
     },
     {
       "id": "stable-packaging-snapshot",
-      "claim": "At the 2026-11-30 preparation point, first-pass packaging produced nine CRC-valid ZIPs; the eight per-skill ZIP hashes match alpha.3 because skills and runtime are unchanged.",
+      "claim": "At the 2026-11-30 preparation point, before MIT notices were added, first-pass packaging produced nine CRC-valid ZIPs and the eight per-skill ZIPs were byte-identical to alpha.3. Each skill distribution now carries an additional MIT LICENSE resource; runtime, helpers, SKILL.md instructions, brand assets, workflows and tests are unchanged.",
       "source_date": "2026-11-30",
-      "evidence_scope": "Writer-preparation snapshot dated 2026-11-30. Preparation-point facts, not final attached release identities. No first-pass size or hash is claimed as final; final package identity belongs to the coordinator's release record and the attached published release when one exists.",
+      "evidence_scope": "Writer-preparation snapshot dated 2026-11-30. The byte-identical observation predates the LICENSE additions and is not a claim about final packages. New per-skill archives are expected to differ from alpha.3 only by the LICENSE addition; a fresh rebuild and check of contents, CRC, hashes and notice preservation is required and has not been recorded as passed. Final package identity belongs to the coordinator's release record and attached release evidence. Alpha.3 tag, assets and source package remain unchanged historical snapshots.",
       "use": "internal",
       "public_wording": null,
       "source_doc": "docs/validation.md"
