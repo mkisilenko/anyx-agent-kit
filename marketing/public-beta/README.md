@@ -6,7 +6,9 @@
 
 Use the [public-beta guide](../../docs/public-beta.md) as the shared route to installation, starter requests and sanitized feedback. The beta uses [alpha.3](https://github.com/mkisilenko/anyx-agent-kit/releases/tag/v0.1.0-alpha.3). Verify that release, its manifest and the final [validation scope](../../docs/validation.md) before using the copy below.
 
-The owner authorized alpha.3 publication in the chat on 17 November 2026. Do not request that same release decision again. Participant invitations, site deployment and social posting retain their actual account, content and channel boundaries.
+The owner authorized alpha.3 publication in the chat on 17 November 2026. It was published that day and its ten assets were verified by anonymous download on 19 November 2026. Do not request that same release decision again. The release ZIPs keep the 17 November documentation, including the earlier sign-in blocker; point readers to the current online beta and validation guides for later connection evidence. Participant invitations, site deployment and social posting retain their actual account, content and channel boundaries.
+
+The [19 November launch review package](../launch-20261119/README.md) supersedes the short copy below for the selected slot. It adds the dated authenticated-read evidence, a site section draft, the existing article update and one social slot with EN/HE alternatives. The copy below stays valid and makes no live-connection claim.
 
 ## Reuse these assets
 
@@ -28,7 +30,7 @@ Publish only after the release and applicable readiness checks are verified. Cho
 
 **Try the Anyx Agent Kit beta.**
 
-Turn authorized WhatsApp group context into a sourced project update or a reviewed materials list. The MIT toolkit includes eight workflows, with dashboards, presentations and video using the tools available in your agent host.
+Turn authorized WhatsApp group context into a sourced project update or a reviewed materials list. The MIT toolkit includes eight workflows. Optional dashboards and HTML presentations need Python; video also needs a local rendering toolchain.
 
 Install the skills, connect Anyx MCP, and choose a group and time window. Start with the beta guide and check the sources in your first result.
 
@@ -40,7 +42,7 @@ Demo visuals use fictional data. Workspace changes need an available destination
 
 **מנסים את הבטא של Anyx Agent Kit.**
 
-הופכים מידע מורשה מקבוצות WhatsApp לעדכון פרויקט עם מקורות או לרשימת חומרים לבדיקה. הערכה כוללת שמונה תהליכי עבודה ברישיון MIT, כולל דשבורד, מצגת ווידאו באמצעות הכלים הזמינים אצל הסוכן.
+הופכים מידע מורשה מקבוצות WhatsApp לעדכון פרויקט עם מקורות או לרשימת חומרים לבדיקה. הערכה כוללת שמונה תהליכי עבודה ברישיון MIT. דשבורד ומצגת HTML אופציונליים דורשים Python; וידאו דורש גם כלי רינדור מקומיים.
 
 מתקינים את הסקילים, מחברים Anyx MCP ובוחרים קבוצה וטווח זמן. מתחילים במדריך הבטא ובודקים את המקורות בתוצאה הראשונה.
 
